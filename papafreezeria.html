@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Papa's Freezeria (9:16)</title>
+  <link rel="icon" type="image/png" href="icon.png">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Wrapper maintaining 9:16 aspect ratio */
+    #gameWrapper {
+      width: 100%;
+      height: 100%;
+      max-width: calc(100vh * 9 / 16);
+      max-height: 100vh;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    #gameContainer {
+      width: 100%;
+      height: 100%;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    embed {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="gameWrapper">
+    <div id="gameContainer">
+      <embed src="http://games.mochiads.com/c/g/papas-freezeria/papasfreezeria.swf"
+             type="application/x-shockwave-flash"></embed>
+    </div>
+  </div>
+
+  <p style="position: absolute; bottom: 10px; text-align: center; width: 100%; color: white; font-family: sans-serif;">
+    Play more games at <a href="http://www.flipline.com/" style="color: #ffcc00;">Flipline Studios</a>
+  </p>
+</body>
+</html>
